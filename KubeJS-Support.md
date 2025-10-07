@@ -28,3 +28,21 @@ ServerEvents.recipes(event=>{
 Parameters
 - Electrode will be damaged in overclocker if it is damagable, otherwise it can be used forever.
 - Boost is the speed multiplier which must greater than 1.
+
+## Remove Recipe
+
+Treater 
+```
+ServerEvents.recipes(event=>{
+	event.remove({ id: 'modularbees:treater/{food}' })
+})
+```
+`food` can be `honey_treat`,`honey_bucket`,`honey_bottle`,`honey_block`,`sugar`
+
+Electrode 
+```
+ServerEvents.recipes(event=>{
+	event.remove({ id: 'modularbees:electrode/{electrode}' })
+})
+```
+`{electrode}` can be `electrode_copper`,`electrode_iron`,`electrode_gold`,`electrode_netherite`
